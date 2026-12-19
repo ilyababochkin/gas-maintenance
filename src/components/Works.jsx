@@ -22,33 +22,33 @@ const Works = () => {
     },
     { 
       id: 2, 
-      cover: '/works/work-2.jpg',
+      cover: '/works/work-2.jpeg',
       title: 'Замена редуктора и шлангов', 
       desc: 'Новая Рига, 45 км от МКАД. Заменили изношенные узлы, проверили настройки давления.',
       extraPhotos: [
-        '/works/work-2-1.jpg',
-        '/works/work-2-2.jpg',
+        '/works/work-2-1.jpeg',
+        '/works/work-2-2.jpeg',
       ]
     },
     { 
       id: 3, 
-      cover: '/works/work-3.jpg',
+      cover: '/works/work-3.webp',
       title: 'Ремонт испарителя СУГ', 
       desc: 'Дмитровское шоссе. Восстановили работу испарительной установки для стабильной подачи газа.',
       extraPhotos: [
-        '/works/work-3-1.jpg',
-        '/works/work-3-2.jpg',
-        '/works/work-3-3.jpg',
+        '/works/work-3-1.webp',
+        '/works/work-3-2.webp',
+        '/works/work-3-3.jpeg',
       ]
     },
     { 
       id: 4, 
-      cover: '/works/work-4.jpg',
+      cover: '/works/work-4.jpeg',
       title: 'Сервисное обслуживание котельного оборудования', 
       desc: 'Диагностика котла, очистка горелки и теплообменника, проверка автоматики безопасности.',
       extraPhotos: [
-        '/works/work-4-1.jpg',
-        '/works/work-4-2.jpg',
+        '/works/work-4-1.jpeg',
+        '/works/work-4-2.jpeg',
       ]
     },
   ];
