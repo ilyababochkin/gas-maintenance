@@ -11,13 +11,13 @@ const Works = () => {
   const works = [
     { 
       id: 1, 
-      cover: '/works/work-1.jpg',
+      cover: '/works/work-1.jpeg',
       title: 'Плановое ТО и опрессовка', 
       desc: 'г. Видное. Проверка герметичности системы, опрессовка и приборная проверка на загазованность.',
       extraPhotos: [
-        '/works/work-1-1.jpg',
-        '/works/work-1-2.jpg',
-        '/works/work-1-3.jpg',
+        '/works/work-1-1.jpeg',
+        '/works/work-1-2.jpeg',
+        '/works/work-1-3.jpeg',
       ]
     },
     { 
