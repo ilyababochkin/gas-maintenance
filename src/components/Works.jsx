@@ -38,7 +38,6 @@ const Works = () => {
       extraPhotos: [
         '/works/work-3-1.webp',
         '/works/work-3-2.webp',
-        '/works/work-3-3.jpeg',
       ]
     },
     { 
