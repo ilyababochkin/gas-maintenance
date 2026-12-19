@@ -17,7 +17,6 @@ const Works = () => {
       extraPhotos: [
         '/works/work-1-1.jpeg',
         '/works/work-1-2.jpeg',
-        '/works/work-1-3.jpeg',
       ]
     },
     { 
